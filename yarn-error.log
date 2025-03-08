@@ -1,0 +1,51 @@
+Arguments: 
+  /usr/local/bin/node /usr/local/bin/yarn
+
+PATH: 
+  /bin:/usr/bin:/usr/local/bin
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  18.20.3
+
+Platform: 
+  linux x64
+
+Trace: 
+  Error: https://registry.yarnpkg.com/p-lingua: Not found
+
+npm manifest: 
+  {
+    "name": "agent-zero",
+    "version": "0.8.1",
+    "description": "Agent Zero - An organic agentic framework",
+    "type": "module",
+    "dependencies": {
+      "p-lingua": "^1.0.0",
+      "webcontainers-api": "^1.1.2",
+      "@webcontainer/api": "^1.1.2",
+      "membrane-computing": "^1.0.0",
+      "parallel-js": "^1.0.0",
+      "pattern-matching": "^1.0.0",
+      "state-machine": "^1.0.0"
+    },
+    "scripts": {
+      "dev": "vite",
+      "build": "vite build", 
+      "preview": "vite preview",
+      "test:membranes": "node src/membranes/test.js",
+      "test:communication": "node src/membranes/test/communication.test.js",
+      "test:integration": "node src/membranes/test/integration.test.js"
+    },
+    "devDependencies": {
+      "vite": "^5.0.0"
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile
